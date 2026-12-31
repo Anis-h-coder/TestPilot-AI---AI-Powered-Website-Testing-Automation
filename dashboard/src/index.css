@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* TestPilot AI — readable, polished typography */
+:root {
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  color: #20263a;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  color: #263047;
+}
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+
+/* Replace tiny utility text with comfortable sizes across all pages. */
+[class*="text-[9px]"],
+[class*="text-[10px]"],
+[class*="text-[11px]"] {
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+.text-xs { font-size: 13px !important; line-height: 1.55 !important; }
+.text-sm { font-size: 14px !important; line-height: 1.6 !important; }
+
+/* Shared surfaces */
+.premium-card {
+  border: 1px solid #e8eaf2;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(30,41,59,.025), 0 12px 30px rgba(30,41,59,.025);
+}
+.brand-mark {
+  display:flex; width:42px; height:42px; align-items:center; justify-content:center;
+  border-radius:14px; color:#fff;
+  background:linear-gradient(145deg,#4f46e5,#8b5cf6);
+  box-shadow:0 8px 18px rgba(99,102,241,.25);
+}
+.nav-link {
+  display:flex; width:100%; align-items:center; gap:12px;
+  border-radius:12px; padding:12px 13px; color:#566176;
+  font-size:14px !important; line-height:1.5; font-weight:600;
+  text-align:left; transition:all .18s ease;
+}
+.nav-link:hover { color:#4f46e5; background:#f7f7ff; }
+.nav-link-active {
+  color:#5145cd; background:linear-gradient(100deg,#f0efff,#f8f6ff);
+  box-shadow:inset 0 0 0 1px #e8e5ff;
+}
+.assist-card {
+  position:relative; overflow:hidden; border-radius:17px; padding:18px;
+  color:white; background:linear-gradient(145deg,#3f3aa9,#6254d9 58%,#8171eb);
+  box-shadow:0 12px 24px rgba(79,70,229,.18);
+}
+.assist-card:after {
+  position:absolute; right:-35px; top:-48px; width:120px; height:120px;
+  border:1px solid #ffffff25; border-radius:50%; content:"";
+  box-shadow:0 0 0 16px #ffffff0b,0 0 0 34px #ffffff08; pointer-events:none;
+}
+.avatar {
+  display:flex; width:34px; height:34px; align-items:center; justify-content:center;
+  border:1px solid #dddafe; border-radius:11px; background:#efedff;
+  color:#5b50c8; font-size:12px; font-weight:800;
+}
+.hero-panel {
+  position:relative; isolation:isolate; overflow:hidden; min-height:260px;
+  border-radius:22px; padding:30px;
+  background:linear-gradient(112deg,#252b70 0%,#3f3a9f 48%,#6656d5 100%);
+  box-shadow:0 16px 35px rgba(57,52,146,.16);
+}
+.hero-panel:before {
+  position:absolute; inset:0; z-index:-1;
+  background:radial-gradient(circle at 75% 20%,#a9a2ff38,transparent 34%),radial-gradient(circle at 90% 100%,#a78bfa38,transparent 30%);
+  content:"";
+}
+.hero-orbit { position:absolute; z-index:-1; right:8%; top:-125px; width:350px; height:350px; border:1px solid #ffffff1d; border-radius:50%; }
+.hero-orbit:after { position:absolute; inset:28px; border:1px solid #ffffff16; border-radius:50%; content:""; }
+.hero-orbit-two { right:2%; top:-75px; width:260px; height:260px; }
+.hero-glow { position:absolute; z-index:-1; right:19%; bottom:-170px; width:330px; height:330px; border-radius:50%; background:#9a8cff24; filter:blur(12px); }
+.hero-code {
+  position:absolute; right:7%; top:50%; width:285px; transform:translateY(-50%) rotate(2deg);
+  border:1px solid #ffffff24; border-radius:16px; padding:17px; color:#e5e9ff;
+  background:#171b4b77; box-shadow:0 20px 50px #171b4b30;
+  font:12px/1.9 ui-monospace,SFMono-Regular,monospace; backdrop-filter:blur(12px);
+}
+.hero-code i { display:inline-block; width:7px; height:7px; border-radius:50%; background:#fca5a5; }
+.hero-code i:nth-child(2){background:#fcd34d}
+.hero-code i:nth-child(3){background:#86efac}
+.section-eyebrow {
+  color:#8791a5; font-size:12px !important; line-height:1.5;
+  font-weight:800; letter-spacing:.11em;
+}
+.section-title {
+  color:#182238; font-size:20px !important; line-height:1.35;
+  font-weight:800; letter-spacing:-.025em;
+}
+.metric-icon { display:flex; width:42px; height:42px; align-items:center; justify-content:center; border-radius:13px; }
+.metric-icon-indigo { color:#5b56d6; background:#f0efff; }
+.metric-icon-violet {color:#8b5cf6;background:#f5efff}
+.metric-icon-amber{color:#d68a20;background:#fff7e8}
+.metric-icon-cyan{color:#0891b2;background:#eafaff}
+
+/* Tables: readable content, quieter but still clear headings. */
+.data-table {
+  width:100%; border-collapse:collapse; white-space:nowrap;
+  text-align:left; font-size:14px !important; line-height:1.55;
+}
+.data-table th {
+  padding:14px 17px; color:#778197; background:#fafbfe;
+  font-size:11px !important; line-height:1.5; font-weight:800;
+  letter-spacing:.08em;
+}
+.data-table td {
+  padding:16px 17px; border-top:1px solid #f0f1f5;
+  color:#657086; font-size:14px !important;
+}
+.data-table tbody tr { transition:background .15s; }
+.data-table tbody tr:hover{background:#fafaff}
+.table-icon { display:flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:9px;background:#f1f0ff;color:#6b61d9; }
+.status-pill {
+  display:inline-flex;align-items:center;gap:6px;border-radius:999px;
+  padding:6px 10px;font-size:12px !important;line-height:1.4;font-weight:800;
+}
+.status-pass {color:#0f9870;background:#eafaf4}
+.status-fail{color:#d97706;background:#fff6e7}
+.animate-in { animation:fadeUp .35s ease both; }
+@keyframes fadeUp { from {opacity:0;transform:translateY(7px)} to {opacity:1;transform:translateY(0)} }
+
+@media (max-width: 900px) {
+  .hero-code { display:none; }
+}
+@media (max-width:640px) {
+  .hero-panel { padding:23px; min-height:270px; }
+  .hero-panel h2 { font-size:25px; }
+  .data-table { font-size:13px !important; }
+  .data-table td { padding:13px 12px; }
+  .data-table th { padding:12px; font-size:10px !important; }
+}
